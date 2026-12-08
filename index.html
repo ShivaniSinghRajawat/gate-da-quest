@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GATE DA 2027 Quest</title>
+<meta name="claude:search" content="A personal gated study game for the GATE Data Science and AI exam. The player works through 46 syllabus topics in order: a six-step learn phase (mind map, guiding questions, Cornell notes, blurting, flashcards, teach-back), then five practice levels with an error log, spaced reviews, Leitner flashcards and a Pomodoro timer. Cozy Ghibli-green look: sunlit pixel-art hills, cottages and plants, string lights. Also called the GATE quest, GATE DA game or study tracker.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2012%2012%22%20shape-rendering=%22crispEdges%22%3E%3Crect%20x=%225%22%20y=%222%22%20width=%222%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%224%22%20y=%223%22%20width=%221%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%225%22%20y=%223%22%20width=%221%22%20height=%221%22%20fill=%22%234f8a52%22/%3E%3Crect%20x=%226%22%20y=%223%22%20width=%222%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%223%22%20y=%224%22%20width=%221%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%224%22%20y=%224%22%20width=%221%22%20height=%221%22%20fill=%22%234f8a52%22/%3E%3Crect%20x=%227%22%20y=%224%22%20width=%222%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%222%22%20y=%225%22%20width=%221%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%223%22%20y=%225%22%20width=%221%22%20height=%221%22%20fill=%22%234f8a52%22/%3E%3Crect%20x=%224%22%20y=%225%22%20width=%221%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%228%22%20y=%225%22%20width=%221%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%229%22%20y=%225%22%20width=%221%22%20height=%221%22%20fill=%22%234f8a52%22/%3E%3Crect%20x=%226%22%20y=%226%22%20width=%221%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%226%22%20y=%227%22%20width=%221%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%226%22%20y=%228%22%20width=%221%22%20height=%221%22%20fill=%22%237fb77e%22/%3E%3Crect%20x=%224%22%20y=%229%22%20width=%225%22%20height=%221%22%20fill=%22%232f4a2e%22/%3E%3Crect%20x=%224%22%20y=%2210%22%20width=%221%22%20height=%221%22%20fill=%22%232f4a2e%22/%3E%3Crect%20x=%225%22%20y=%2210%22%20width=%223%22%20height=%221%22%20fill=%22%237a5a45%22/%3E%3Crect%20x=%228%22%20y=%2210%22%20width=%221%22%20height=%221%22%20fill=%22%232f4a2e%22/%3E%3Crect%20x=%224%22%20y=%2211%22%20width=%225%22%20height=%221%22%20fill=%22%232f4a2e%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#home">GATE DA <span>Quest</span></a>
+  <nav id="nav"></nav>
+  <div class="hud">
+    <span id="streak" title="Day streak">🔥 0</span>
+    <span id="xp">0 XP</span>
+    <div id="pomo" title="Pomodoro: 25 min focus, 5 min break, 15 after four rounds">
+      <span id="pomo-mode">focus</span><b id="pomo-time">25:00</b>
+      <button id="pomo-btn" class="mini">Start</button><button id="pomo-reset" class="mini ghost" title="Reset">↺</button>
+    </div>
+  </div>
+</header>
+<main id="app"><p class="muted">Loading…</p></main>
+<footer class="shelf" aria-hidden="true"><div class="row2"><div class="deco"><i class="plant"></i><i class="cat"></i></div><div class="deco"><small>one topic at a time ☕</small><i class="cup"></i><i class="sprout"></i></div></div></footer>
+<div id="toasts"></div>
+
+<!-- data: syllabus + one script per topic pack (add a line here for every new pack) -->
+<script src="data/syllabus.js"></script>
+<script src="data/content/s1t01.js"></script>
+<script src="data/content/s1t02.js"></script>
+<script src="data/content/s1t03.js"></script>
+<script src="data/content/s1t04.js"></script>
+<script src="data/content/s1t05.js"></script>
+<script src="data/content/s1t06.js"></script>
+<script src="data/content/s1t07.js"></script>
+<script src="data/content/s1t08.js"></script>
+<script src="data/content/s1t09.js"></script>
+<script src="data/content/s1t10.js"></script>
+<script src="data/content/s2t01.js"></script>
+<script src="data/content/s2t02.js"></script>
+<script src="data/content/s2t03.js"></script>
+<script src="data/content/s2t04.js"></script>
+<script src="data/content/s2t05.js"></script>
+<script src="data/content/s3t01.js"></script>
+<script src="data/content/s3t02.js"></script>
+<script src="data/content/s3t03.js"></script>
+<script src="data/content/s4t01.js"></script>
+<script src="data/content/s4t02.js"></script>
+<script src="data/content/s4t03.js"></script>
+<script src="data/content/s4t04.js"></script>
+<script src="data/content/s4t05.js"></script>
+<script src="data/content/s4t06.js"></script>
+<script src="data/content/s5t01.js"></script>
+<script src="data/content/s5t02.js"></script>
+<script src="data/content/s5t03.js"></script>
+<script src="data/content/s5t04.js"></script>
+<script src="data/content/s5t05.js"></script>
+<script src="data/content/s5t06.js"></script>
+<script src="data/content/s6t01.js"></script>
+<script src="data/content/s6t02.js"></script>
+<script src="data/content/s6t03.js"></script>
+<script src="data/content/s6t04.js"></script>
+<script src="data/content/s6t05.js"></script>
+<script src="data/content/s6t06.js"></script>
+<script src="data/content/s6t07.js"></script>
+<script src="data/content/s6t08.js"></script>
+<script src="data/content/s7t01.js"></script>
+<script src="data/content/s7t02.js"></script>
+<script src="data/content/s7t03.js"></script>
+<script src="data/content/s7t04.js"></script>
+<script src="data/content/s7t05.js"></script>
+<script src="data/content/s8t01.js"></script>
+<script src="data/content/s8t02.js"></script>
+<script src="data/content/s8t03.js"></script>
+<!-- engine -->
+<script src="src/app.js"></script>
+</body>
+</html>
